@@ -32,7 +32,7 @@ Dr. Alessandro grew up in Itapetininga as the son of an agropecuarista: he knows
 - Administrative procedures for rural property, with partner engineers who work together with the office: CAR (Cadastro Ambiental Rural), ITR, CCIR junto ao INCRA, desmembramento de terras, georreferenciamento rural. Copy frames the office as handling the legal and administrative side and the engineers as independent licensed professionals (Código de Ética art. 40, IV forbids advertising advocacy together with other activities; the lawyer should confirm this framing).
 - First contact is always WhatsApp; service is in person at the office and online for the region.
 - Office: Rua Adolfo Arruda Melo, 330, Jardim Itália, Itapetininga/SP, CEP 18201-750.
-- Phone/WhatsApp: (15) 99760-7199. Instagram: @adv.carrielvieira.
+- WhatsApp: (15) 99760-7199. Landline: (15) 3272-2648 (added 2026-11-13, shown in contact and footer). Instagram: @adv.carrielvieira.
 - Canonical WhatsApp link for every CTA and the floating button: `https://wa.me/5515997607199?text=Ol%C3%A1,%20Dr.%20Alessandro.%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20uma%20an%C3%A1lise%20do%20meu%20caso`
 
 ## Capabilities and Constraints
@@ -41,9 +41,9 @@ Dr. Alessandro grew up in Itapetininga as the son of an agropecuarista: he knows
 - Official name is "Carriel Vieira Advogados" everywhere, even though the team photo reads "Carriel Advogados".
 - No email field or contact form for now; WhatsApp only.
 - No analytics, pixel or cookie banner; adding analytics later would require revisiting consent.
-- FAQ answers are general information written by the developer and still need the lawyer's review.
+- FAQ answers are general information written by the developer, reviewed and approved by Dr. Alessandro on 2026-11-13.
 - Identification shown on the site: OAB/SP 314.944 (about section, hero caption, footer) and the society's legal name and CNPJ in the footer.
-- Open decisions: the society's own OAB registration number (registro da sociedade, distinct from the CNPJ; not yet provided), business hours (omitted until provided), final domain (none yet; no canonical URL; live at `adv-carrielvieira.pages.dev`, which og:image and JSON-LD currently point to), team member names, and the lawyer's review of the FAQ answers.
+- Open decisions: the society's own OAB registration number (registro da sociedade, distinct from the CNPJ; not yet provided), business hours (omitted until provided), final domain (none yet; no canonical URL; live at `adv-carrielvieira.pages.dev`, which og:image and JSON-LD currently point to), and Ryan Ramos Carriel Vieira's role title (not yet a lawyer; shown as "Equipe do escritório"). The lawyer reviewed and approved the FAQ on 2026-11-13.
 
 ## Brand Commitments
 
@@ -57,9 +57,10 @@ Dr. Alessandro grew up in Itapetininga as the son of an agropecuarista: he knows
 - `./logo.jpg` — office logo.
 - `./assinando docs.jpg` — Dr. Alessandro signing documents next to Direito Agrário books (hero).
 - `./foto preto e branco.jpg` — black-and-white portrait, light paneled wall (About).
-- `./foto bem vindo.jpg` — team of five under "Bem-vindos à Carriel Advogados" (team section). Team is presented collectively; no names or roles are known and none may be invented.
+- `./foto bem vindo.jpg` — team of five under "Bem-vindos à Carriel Advogados" (team section).
+- Team (confirmed 2026-11-13): Dr. Alessandro Carriel Vieira (OAB/SP 314.944, responsible), Dr. Luiz Guilherme Gomes Vieira (OAB/SP 489.569), Dr. João Felipe Steidle Orfeu (OAB/SP 484.517), Dr. Carlos Eduardo Furtado Graça (OAB/SP 551.079), and Ryan Ramos Carriel Vieira (team member, not yet registered with the OAB; never present him as a lawyer, and do not mention any family relationship on the site, per the client). Which person is which in the group photo is unknown; do not caption faces.
 - Verifiable facts only: practicing since 2012, OAB/SP 314.944, CNPJ 29.724.516/0001-60, raised in Itapetininga, son of an agropecuarista, the six practice areas and the rural administrative procedures, address and contacts.
-- Absent and not to be fabricated: testimonials, client counts, success rates, awards, press, team member names, names or registrations of the partner engineers.
+- Absent and not to be fabricated: testimonials, client counts, success rates, awards, press, roles beyond those listed for the team, names or registrations of the partner engineers.
 
 ## Product Principles
 

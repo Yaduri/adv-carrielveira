@@ -273,6 +273,13 @@ h3 { font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height
 .team__copy > p:not(.eyebrow) { margin-top: 1.2rem; color: var(--muted-light); font-size: 1.04rem; max-width: 34rem; }
 .team__photo { justify-self: end; width: 100%; max-width: 27rem; border: 1px solid var(--line-light); padding: .6rem; }
 .team__photo img { width: 100%; }
+.team__list { margin-top: 2rem; border-top: 1px solid var(--line-light); max-width: 34rem; }
+.team__list li {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem 1.5rem;
+  padding: .85rem 0; border-bottom: 1px solid var(--line-light);
+}
+.team__list strong { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; line-height: 1.25; color: #fff; }
+.team__list span { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
 
 /* ---------- Passos ---------- */
 
