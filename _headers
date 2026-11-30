@@ -1,0 +1,6 @@
+# Evita indexação do subdomínio temporário do Cloudflare Pages
+https://adv-carrielvieira.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+https://*.adv-carrielvieira.pages.dev/*
+  X-Robots-Tag: noindex, nofollow

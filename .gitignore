@@ -5,3 +5,9 @@
 # Documentos privados (contratos etc.) nunca vão para o repositório público
 *.docx
 *.pdf
+
+# Segredos locais (chave do Gemini etc.)
+.env
+
+# Arquivos de trabalho do vídeo do Reels
+video/work/

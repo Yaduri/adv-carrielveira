@@ -1,0 +1,12 @@
+# Carriel Vieira Advogados
+
+User-agent: *
+Allow: /
+
+# Arquivos internos do projeto (não são páginas do site)
+Disallow: /PRODUCT.md
+Disallow: /DESIGN.md
+Disallow: /.impeccable/
+Disallow: /video/
+
+Sitemap: https://carrielvieira.adv.br/sitemap.xml
